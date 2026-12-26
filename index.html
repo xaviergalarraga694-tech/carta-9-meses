@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Para mi Gasparín — 9 meses</title>
+<style>
+  :root {
+    --bg: #0e0b14;
+    --card: #1a1526;
+    --accent: #ff5d8f;
+    --accent-2: #ff8fab;
+    --text: #f6f2fc;
+    --muted: #b9b0cb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #2c1d42 0%, var(--bg) 70%);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+  }
+  .hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+  }
+  .heart {
+    position: absolute;
+    bottom: -40px;
+    font-size: 20px;
+    opacity: 0;
+    animation: floatUp linear forwards;
+  }
+  @keyframes floatUp {
+    0% { transform: translateY(0) scale(0.8); opacity: 0; }
+    15% { opacity: 0.7; }
+    85% { opacity: 0.6; }
+    100% { transform: translateY(-110vh) scale(1.25); opacity: 0; }
+  }
+  .box {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 620px;
+    background: rgba(26, 21, 38, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 32px 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  }
+  .cover {
+    text-align: center;
+    padding: 24px 8px;
+  }
+  .tap-btn {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 18px 38px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 12px 28px rgba(255, 93, 143, 0.4);
+    transition: transform 0.15s ease;
+  }
+  .tap-btn:active { transform: scale(0.95); }
+  .hint {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .letter {
+    display: none;
+    line-height: 1.78;
+    font-size: 1.03rem;
+  }
+  .letter.open { display: block; }
+  .letter p {
+    margin: 0 0 18px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .letter p.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .ending {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--accent-2);
+    margin-top: 24px !important;
+  }
+  .actions {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+  }
+  .close-btn {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  .close-btn:hover { color: var(--text); border-color: rgba(255, 255, 255, 0.35); }
+</style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <main class="box">
+    <section class="cover" id="cover">
+      <button class="tap-btn" id="openBtn">Presiona 💌</button>
+      <div class="hint">Hay algo guardado para ti...</div>
+    </section>
+
+    <article class="letter" id="letter" aria-live="polite">
+      <p>Feliz noveno mes, mi Gasparín 👻✨.</p>
+      <p>Hoy me detengo a pensar en todo lo que hemos construido en estos nueve meses, incluso con la distancia de por medio 🌎, y de verdad me cuesta creer lo rápido que ha pasado el tiempo cuando estoy contigo ⏳. No es solo el calendario ni la cuenta de los días, sino la forma en que logras cambiar mi día con un mensaje 💬, una nota de voz 🎙️, una risa 😄 o simplemente estando presente aunque no estemos en el mismo lugar 📍. Contigo aprendí que el cariño de verdad se nota en los detalles pequeños: en cómo escuchas 👂, en la paciencia, en las ganas de quedarse incluso cuando la lejanía pesa 🌧️ y en esa manera tan tuya de hacer que todo valga la pena.</p>
+      <p>Gracias por cada momento bueno 🌟, por las conversaciones largas hasta tarde 🌙, por las ocurrencias 😂, por los celos bobos, por las reconciliaciones y hasta por esos ratos en los que no hace falta decir mucho para sentirnos cerca 🤍. A veces la distancia se siente como un muro frío, pero tú siempre encuentras la grieta por donde entra la luz 🕯️, y por eso te admiro y te agradezco tanto.</p>
+      <p>Nueve meses no son poca cosa cuando se trata de sostener algo desde lejos; implican confiar cuando hay dudas, hablar cuando cuesta, perdonar cuando duele y volver a elegirse una y otra vez sin importar qué pase afuera 🛡️. Yo quiero seguir sumando capítulos contigo 📖, cuidándote a mi manera, apoyándote 🤝, celebrando tus logros y estando ahí en tus días grises, no solo en los buenos. Quiero que sigamos construyendo este camino juntos hasta que por fin podamos vernos frente a frente 👀✨, mirarnos sin pantallas de por medio y recuperar todo el tiempo que nos ha tocado esperar.</p>
+      <p>Si algún día dudas de lo que siento por ti, recuerda que en medio de tanta rutina y tanta distancia sigues siendo mi pensamiento favorito al despertar y el último antes de dormir 🌙💭. No necesito que todo sea perfecto para querer quedarme; me basta con saber que eres tú, con tu carácter, tus silencios y esa forma única de marcarme.</p>
+      <p>Gracias por no soltarme cuando tocó entenderse, por enseñarme a amar con más calma y por hacer que nueve meses se sientan como el comienzo de algo enorme 🫶✨. Cada día que pasa me convenzo más de que valió la pena esperar, y lo que falta por vivir contigo me da aún más ganas de seguir adelante.</p>
+      <p>Prometo seguir cuidando lo nuestro, escuchándote de verdad y recordándote siempre lo valiosa que eres, hoy, mañana y en cada mes que venga 🌹🤍.</p>
+      <p class="ending">Te amó ❤️‍🩹💫.</p>
+
+      <div class="actions">
+        <button class="close-btn" id="closeBtn">Cerrar carta</button>
+      </div>
+    </article>
+  </main>
+
+<script>
+  const openBtn = document.getElementById('openBtn');
+  const closeBtn = document.getElementById('closeBtn');
+  const cover = document.getElementById('cover');
+  const letter = document.getElementById('letter');
+  const paragraphs = Array.from(letter.querySelectorAll('p'));
+  const heartsContainer = document.getElementById('hearts');
+  let heartTimer = null;
+
+  function spawnHeart() {
+    const el = document.createElement('span');
+    el.className = 'heart';
+    const icons = ['❤️‍🩹', '💫', '👻', '🤍', '✨'];
+    el.textContent = icons[Math.floor(Math.random() * icons.length)];
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.animationDuration = (5 + Math.random() * 4) + 's';
+    heartsContainer.appendChild(el);
+    setTimeout(() => el.remove(), 9500);
+  }
+
+  openBtn.addEventListener('click', () => {
+    cover.style.display = 'none';
+    letter.classList.add('open');
+    paragraphs.forEach((p, i) => {
+      setTimeout(() => p.classList.add('show'), i * 320);
+    });
+    spawnHeart();
+    heartTimer = setInterval(spawnHeart, 900);
+  });
+
+  closeBtn.addEventListener('click', () => {
+    clearInterval(heartTimer);
+    paragraphs.forEach(p => p.classList.remove('show'));
+    letter.classList.remove('open');
+    cover.style.display = 'block';
+  });
+</script>
+</body>
+</html>
